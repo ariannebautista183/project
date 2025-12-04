@@ -7,7 +7,7 @@
 
 
 body {
-  background: url('./image/BG\ HOME\ 2.jpg') no-repeat center center fixed;
+  background: url('../project/image/BG\ HOME\ 2.jpg') no-repeat center center fixed;
   background-size: cover;
   color: white;
 }
